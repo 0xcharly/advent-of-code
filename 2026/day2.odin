@@ -8,7 +8,9 @@ main :: proc() {
 	fmt.println("Part 2:", part2())
 }
 
+@(private)
 DAY2_DATA :: #load("day2.dat", string)
+@(private)
 WAYPOINTS :: "roygbv"
 
 @(private)
